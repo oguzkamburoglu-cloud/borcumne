@@ -9,8 +9,6 @@ on:
     - cron: "30 14 * * 1-5"   # 17.30 TSİ: bülten gecikirse ikinci deneme
     - cron: "15 5 * * *"      # 08.15 TSİ: faiz ve kart tavanı değişiklikleri için sabah kontrolü
   workflow_dispatch:
-  push:
-    branches: [claude/gunluk-veriler-otomasyon]   # GEÇİCİ: yalnız deneme, yayın yapmaz
 
 permissions:
   contents: write
@@ -40,7 +38,6 @@ jobs:
         run: python3 arac/araclar/gunluk_veriler.py --site site
 
       - name: Değişiklik varsa yayınla
-        if: github.event_name != 'push'
         working-directory: site
         env:
           GH_TOKEN: ${{ github.token }}
@@ -56,9 +53,3 @@ jobs:
           git push
           # GitHub Pages'in yeniden derlemesini iste (kendiliğinden başlamazsa diye; hata verse de sorun değil)
           gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
-
-      - name: Deneme çıktısı
-        if: github.event_name == 'push'
-        run: |
-          ls -la site/gunluk-veriler
-          head -c 1500 site/gunluk-veriler/veri.json
