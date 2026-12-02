@@ -1,0 +1,64 @@
+# BorcumNe · Günlük veriler sayfası (https://borcumne.com.tr/gunluk-veriler/)
+# TCMB'nin resmi yayınlarını okur, sayfayı yeniden üretir ve veri değiştiyse gh-pages dalına yazar.
+# Ücretsizdir: yalnız GitHub Actions ve TCMB'nin herkese açık sayfaları kullanılır, API anahtarı gerekmez.
+name: Günlük veriler (TCMB)
+
+on:
+  schedule:
+    - cron: "45 12 * * 1-5"   # 15.45 TSİ: TCMB kur bülteni 15.30 civarında yayımlanır
+    - cron: "30 14 * * 1-5"   # 17.30 TSİ: bülten gecikirse ikinci deneme
+    - cron: "15 5 * * *"      # 08.15 TSİ: faiz ve kart tavanı değişiklikleri için sabah kontrolü
+  workflow_dispatch:
+  push:
+    branches: [claude/gunluk-veriler-otomasyon]   # GEÇİCİ: yalnız deneme, yayın yapmaz
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: gunluk-veriler
+  cancel-in-progress: false
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Betiği al
+        uses: actions/checkout@v4
+        with:
+          path: arac
+
+      - name: Yayındaki siteyi al (gh-pages)
+        uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: site
+
+      - name: TCMB verilerini oku, sayfayı üret
+        run: python3 arac/araclar/gunluk_veriler.py --site site
+
+      - name: Değişiklik varsa yayınla
+        if: github.event_name != 'push'
+        working-directory: site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add gunluk-veriler sitemap.xml
+          if git diff --cached --quiet; then
+            echo "Veri değişmedi, yayın yok."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Günlük veriler: TCMB $(TZ=Europe/Istanbul date +%Y-%m-%d)"
+          git push
+          # GitHub Pages'in yeniden derlemesini iste (kendiliğinden başlamazsa diye; hata verse de sorun değil)
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
+
+      - name: Deneme çıktısı
+        if: github.event_name == 'push'
+        run: |
+          ls -la site/gunluk-veriler
+          head -c 1500 site/gunluk-veriler/veri.json
