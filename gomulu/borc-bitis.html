@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Borç bitiş hesaplayıcısı · BorcumNe</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://borcumne.com.tr/hesapla/">
+<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:Inter;font-weight:400 700;font-display:swap;src:url(/fonts/inter-latin.woff2) format("woff2")}@font-face{font-family:Fraunces;font-weight:500 600;font-display:swap;src:url(/fonts/fraunces-latin.woff2) format("woff2")}html,body{margin:0;padding:0;background:transparent}body{padding:2px}</style>
+<link rel="stylesheet" href="/gomulu/hesap.css">
+</head>
+<body>
+<div class="bn-hesap" data-bn-hesap>
+<h2>Borcum ne zaman biter?</h2>
+<p class="bn-alt">Kalan borcu, aylık faizi ve her ay ödeyebileceğiniz tutarı yazın.</p>
+<div class="bn-alanlar">
+<label>Kalan borç (TL)<input data-bn="borc" inputmode="decimal" autocomplete="off" value="50.000"></label>
+<label>Aylık faiz (%)<input data-bn="faiz" inputmode="decimal" autocomplete="off" value="3,58"></label>
+<label>Aylık ödeme (TL)<input data-bn="odeme" inputmode="decimal" autocomplete="off" value="5.000"></label>
+</div>
+<label class="bn-vergi"><input type="checkbox" data-bn="vergi" checked> Faize %15 KKDF ve %15 BSMV ekle (kredi kartı, KMH ve ihtiyaç kredisinde uygulanır)</label>
+<div class="bn-sonuc" data-bn="sonuc" aria-live="polite"></div>
+<p class="bn-kiyas" data-bn="kiyas"></p>
+<p class="bn-not">Yaklaşık hesaptır, finansal danışmanlık değildir. Rakamlar cihazınızda hesaplanır, hiçbir yere gönderilmez.</p>
+<p class="bn-imza"><span>Hesaplayıcı: <a href="https://borcumne.com.tr/hesapla/?utm_source=gomulu&amp;utm_medium=widget&amp;utm_campaign=borc-bitis" target="_blank" rel="noopener">BorcumNe</a></span><a href="https://borcumne.com.tr/sitene-ekle/?utm_source=gomulu&amp;utm_medium=widget" target="_blank" rel="noopener">Sitene ekle</a></p>
+</div>
+<script src="/gomulu/hesap.js" defer></script>
+</body>
+</html>
