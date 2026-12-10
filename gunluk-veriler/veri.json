@@ -1,5 +1,5 @@
 {
- "degisti": "2026-12-09",
+ "degisti": "2026-12-10",
  "gecelik": [
   [
    "2019-12-13",
@@ -202,7 +202,7 @@
    39.0
   ]
  ],
- "guncellendi": "9 Aralık 2026, 22.00",
+ "guncellendi": "10 Aralık 2026, 23.55",
  "kart_azami": [
   {
    "akdi_1": 3.25,
@@ -380,120 +380,120 @@
  ],
  "kaynak_durumu": {},
  "kur_bulteni": {
-  "bulten": "2026/232",
+  "bulten": "2026/233",
   "kurlar": [
    {
     "birim": 1,
-    "doviz_alis": 50.9776,
-    "doviz_satis": 51.0695,
-    "efektif_alis": 50.9419,
-    "efektif_satis": 51.1461,
+    "doviz_alis": 51.0035,
+    "doviz_satis": 51.0954,
+    "efektif_alis": 50.9678,
+    "efektif_satis": 51.172,
     "isim": "ABD DOLARI",
     "kod": "USD"
    },
    {
     "birim": 1,
-    "doviz_alis": 33.4936,
-    "doviz_satis": 33.712,
-    "efektif_alis": 33.3395,
-    "efektif_satis": 33.9143,
+    "doviz_alis": 33.497,
+    "doviz_satis": 33.7155,
+    "efektif_alis": 33.343,
+    "efektif_satis": 33.9178,
     "isim": "AVUSTRALYA DOLARI",
     "kod": "AUD"
    },
    {
     "birim": 1,
-    "doviz_alis": 7.3992,
-    "doviz_satis": 7.4355,
-    "efektif_alis": 7.394,
-    "efektif_satis": 7.4526,
+    "doviz_alis": 7.4044,
+    "doviz_satis": 7.4408,
+    "efektif_alis": 7.3993,
+    "efektif_satis": 7.4579,
     "isim": "DANİMARKA KRONU",
     "kod": "DKK"
    },
    {
     "birim": 1,
-    "doviz_alis": 55.3863,
-    "doviz_satis": 55.4861,
-    "efektif_alis": 55.3476,
-    "efektif_satis": 55.5693,
+    "doviz_alis": 55.4255,
+    "doviz_satis": 55.5253,
+    "efektif_alis": 55.3867,
+    "efektif_satis": 55.6086,
     "isim": "EURO",
     "kod": "EUR"
    },
    {
     "birim": 1,
-    "doviz_alis": 66.2748,
-    "doviz_satis": 66.6203,
-    "efektif_alis": 66.2284,
-    "efektif_satis": 66.7202,
+    "doviz_alis": 66.3368,
+    "doviz_satis": 66.6827,
+    "efektif_alis": 66.2904,
+    "efektif_satis": 66.7827,
     "isim": "İNGİLİZ STERLİNİ",
     "kod": "GBP"
    },
    {
     "birim": 1,
-    "doviz_alis": 59.4602,
-    "doviz_satis": 59.842,
-    "efektif_alis": 59.371,
-    "efektif_satis": 59.9317,
+    "doviz_alis": 59.4302,
+    "doviz_satis": 59.8117,
+    "efektif_alis": 59.341,
+    "efektif_satis": 59.9014,
     "isim": "İSVİÇRE FRANGI",
     "kod": "CHF"
    },
    {
     "birim": 1,
-    "doviz_alis": 4.9035,
-    "doviz_satis": 4.9543,
-    "efektif_alis": 4.9001,
-    "efektif_satis": 4.9657,
+    "doviz_alis": 4.8999,
+    "doviz_satis": 4.9507,
+    "efektif_alis": 4.8965,
+    "efektif_satis": 4.962,
     "isim": "İSVEÇ KRONU",
     "kod": "SEK"
    },
    {
     "birim": 1,
-    "doviz_alis": 35.7181,
-    "doviz_satis": 35.8792,
-    "efektif_alis": 35.586,
-    "efektif_satis": 36.0156,
+    "doviz_alis": 35.5869,
+    "doviz_satis": 35.7474,
+    "efektif_alis": 35.4552,
+    "efektif_satis": 35.8832,
     "isim": "KANADA DOLARI",
     "kod": "CAD"
    },
    {
     "birim": 1,
-    "doviz_alis": 163.8393,
-    "doviz_satis": 165.9832,
-    "efektif_alis": 161.3817,
-    "efektif_satis": 168.4729,
+    "doviz_alis": 163.9225,
+    "doviz_satis": 166.0674,
+    "efektif_alis": 161.4636,
+    "efektif_satis": 168.5584,
     "isim": "KUVEYT DİNARI",
     "kod": "KWD"
    },
    {
     "birim": 1,
-    "doviz_alis": 5.1553,
-    "doviz_satis": 5.19,
-    "efektif_alis": 5.1517,
-    "efektif_satis": 5.2019,
+    "doviz_alis": 5.1824,
+    "doviz_satis": 5.2172,
+    "efektif_alis": 5.1788,
+    "efektif_satis": 5.2292,
     "isim": "NORVEÇ KRONU",
     "kod": "NOK"
    },
    {
     "birim": 1,
-    "doviz_alis": 13.5772,
-    "doviz_satis": 13.6017,
-    "efektif_alis": 13.4754,
-    "efektif_satis": 13.7037,
+    "doviz_alis": 13.5839,
+    "doviz_satis": 13.6084,
+    "efektif_alis": 13.482,
+    "efektif_satis": 13.7104,
     "isim": "SUUDİ ARABİSTAN RİYALİ",
     "kod": "SAR"
    },
    {
     "birim": 100,
-    "doviz_alis": 31.5422,
-    "doviz_satis": 31.751,
-    "efektif_alis": 31.4255,
-    "efektif_satis": 31.8717,
+    "doviz_alis": 31.5846,
+    "doviz_satis": 31.7938,
+    "efektif_alis": 31.4678,
+    "efektif_satis": 31.9146,
     "isim": "JAPON YENİ",
     "kod": "JPY"
    },
    {
     "birim": 1,
-    "doviz_alis": 10.294,
-    "doviz_satis": 10.4287,
+    "doviz_alis": 10.3058,
+    "doviz_satis": 10.4406,
     "efektif_alis": null,
     "efektif_satis": null,
     "isim": "RUMEN LEYİ",
@@ -501,8 +501,8 @@
    },
    {
     "birim": 1,
-    "doviz_alis": 0.6129,
-    "doviz_satis": 0.62092,
+    "doviz_alis": 0.61527,
+    "doviz_satis": 0.62332,
     "efektif_alis": null,
     "efektif_satis": null,
     "isim": "RUS RUBLESİ",
@@ -510,8 +510,8 @@
    },
    {
     "birim": 1,
-    "doviz_alis": 7.5941,
-    "doviz_satis": 7.6935,
+    "doviz_alis": 7.6014,
+    "doviz_satis": 7.7008,
     "efektif_alis": null,
     "efektif_satis": null,
     "isim": "ÇİN YUANI",
@@ -519,8 +519,8 @@
    },
    {
     "birim": 1,
-    "doviz_alis": 0.1834,
-    "doviz_satis": 0.1858,
+    "doviz_alis": 0.18345,
+    "doviz_satis": 0.18585,
     "efektif_alis": null,
     "efektif_satis": null,
     "isim": "PAKİSTAN RUPİSİ",
@@ -528,8 +528,8 @@
    },
    {
     "birim": 1,
-    "doviz_alis": 13.9153,
-    "doviz_satis": 14.0973,
+    "doviz_alis": 13.9193,
+    "doviz_satis": 14.1014,
     "efektif_alis": null,
     "efektif_satis": null,
     "isim": "KATAR RİYALİ",
@@ -546,8 +546,8 @@
    },
    {
     "birim": 1,
-    "doviz_alis": 29.8188,
-    "doviz_satis": 30.2089,
+    "doviz_alis": 29.8339,
+    "doviz_satis": 30.2243,
     "efektif_alis": null,
     "efektif_satis": null,
     "isim": "AZERBAYCAN YENİ MANATI",
@@ -555,8 +555,8 @@
    },
    {
     "birim": 1,
-    "doviz_alis": 13.8018,
-    "doviz_satis": 13.9824,
+    "doviz_alis": 13.8085,
+    "doviz_satis": 13.9892,
     "efektif_alis": null,
     "efektif_satis": null,
     "isim": "BİRLEŞİK ARAP EMİRLİKLERİ DİRHEMİ",
@@ -564,8 +564,8 @@
    },
    {
     "birim": 1,
-    "doviz_alis": 0.10803,
-    "doviz_satis": 0.10944,
+    "doviz_alis": 0.10864,
+    "doviz_satis": 0.11006,
     "efektif_alis": null,
     "efektif_satis": null,
     "isim": "KAZAKİSTAN TENGESİ",
@@ -573,7 +573,7 @@
    },
    {
     "birim": 1,
-    "doviz_alis": 68.2533,
+    "doviz_alis": 68.3017,
     "doviz_satis": null,
     "efektif_alis": null,
     "efektif_satis": null,
@@ -581,7 +581,7 @@
     "kod": "XDR"
    }
   ],
-  "tarih": "2026-12-09"
+  "tarih": "2026-12-10"
  },
  "kur_gecmisi": {
   "2026-10-19": {
@@ -1212,6 +1212,24 @@
    "USD": [
     50.9776,
     51.0695
+   ]
+  },
+  "2026-12-10": {
+   "CHF": [
+    59.4302,
+    59.8117
+   ],
+   "EUR": [
+    55.4255,
+    55.5253
+   ],
+   "GBP": [
+    66.3368,
+    66.6827
+   ],
+   "USD": [
+    51.0035,
+    51.0954
    ]
   }
  },
