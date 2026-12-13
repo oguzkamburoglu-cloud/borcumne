@@ -348,3 +348,64 @@ article.prose { max-width: 720px; margin: 0 auto; padding: 64px 24px 30px; font-
   .artcover { border-radius: 18px 18px 0 0; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+
+/* ——— Beyaz zemin (13 Ara 2026): sayfa zemini beyaz, zemin üstündeki beyaz yazılar koyu lacivert.
+   Koyu kartlar (gizlilik kutusu, öne çıkan paket, "Kısaca" kutusu, uygulama kartı, oran kartları,
+   telefon çerçeveleri, yazı kapakları) bilerek koyu kaldı; içlerinde açık renkler geri yükleniyor. ——— */
+:root {
+  --text: #13203F;
+  --muted: #55607A;
+  --faint: #6B7590;
+  --hair: rgba(19, 32, 63, .10);
+  --hair-2: rgba(19, 32, 63, .18);
+  --glass: rgba(255, 255, 255, .82);
+  --gold-txt: #8A5A0C;
+  color-scheme: light;
+}
+.privacy, .plan.best, .keybox, .appcta .in, .gv-oran {
+  --text: #E9ECF5; --muted: #A3ADC6; --faint: #8A94AE;
+  --hair: rgba(233, 236, 245, .10); --hair-2: rgba(233, 236, 245, .18);
+  color-scheme: dark;
+}
+body, body.paper { background: #fff; color: var(--text); }
+a, body.paper a { color: var(--gold-txt); }
+.privacy a, .plan.best a, .keybox a, .appcta .in a { color: var(--gold-2); }
+
+header.top { background: rgba(255, 255, 255, .86); }
+.brand, body.paper header.top .brand, footer .brand, body.paper footer .brand { color: var(--paper-ink); }
+.brand b { color: var(--gold-deep); }
+nav.links a:hover, nav.links a[aria-current],
+body.paper nav.links a:hover, body.paper nav.links a[aria-current] { color: var(--paper-ink); }
+nav.links a.cta, body.paper nav.links a.cta { color: #1A1204; }
+.btn.line { color: var(--paper-ink); background: #fff; }
+.btn.gold { color: #1A1204; }
+
+.eyebrow, .step::before, .acard .kick, .viz .vt { color: var(--gold-txt); }
+.hero::before {
+  background:
+    radial-gradient(600px 420px at 78% 30%, rgba(233, 180, 76, .14), transparent 70%),
+    radial-gradient(700px 520px at 12% 0%, rgba(58, 98, 210, .10), transparent 70%),
+    #fff;
+}
+.hero h1, .hero h1 .l:last-child { color: var(--paper-ink); }
+.hero h1 .l + .l { color: rgba(19, 32, 63, .55); }
+.hero h1 em, .stat b em, .chip-float strong em { color: var(--gold-deep); }
+.chip-float { box-shadow: 0 20px 40px -24px rgba(19, 32, 63, .35); }
+.chip-float strong { color: var(--paper-ink); }
+
+.stat b, .head h2, .step h3, .feature h3, .tile h3, .plan:not(.best) .price, details summary, .acard h3,
+.final h2, .pagehead h1, .doc h2, .arthead h1 { color: var(--paper-ink); }
+.doc p, .doc li { color: #33405C; }
+.step, .tile, .plan:not(.best), .doc .card { background: #F7F8FB; }
+.acard { background: #fff; }
+.tile .ico, .ticks li::after { color: var(--gold-deep); border-color: var(--gold-deep); }
+.plan:not(.best) .launch { color: var(--gold-txt); }
+details summary::after { color: var(--gold-deep); }
+.shot::before { background: radial-gradient(70% 60% at 50% 45%, rgba(58, 98, 210, .12), transparent 70%), #F7F8FB; }
+
+.crumbs a:hover, footer a:hover, body.paper footer a:hover { color: var(--paper-ink); }
+footer { background: #F5F6F9; }
+
+.arthead { background: #fff; }
+.arthead::before { background: radial-gradient(600px 360px at 85% 0%, rgba(233,180,76,.14), transparent 70%), radial-gradient(600px 400px at 0% 0%, rgba(58,98,210,.10), transparent 70%); }
+.related { background: #F7F8FB; }

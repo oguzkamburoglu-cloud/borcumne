@@ -22,7 +22,7 @@ Premium tasarımlı statik site: yalnız HTML, CSS, kendi sunucusunda barındır
 ## Yüklemeden önce
 - `destek@borcumne.com.tr` posta kutusunu aç (alan adı firmasında e-posta yönlendirmesi de olur). Bu adres sitede, uygulamanın gizlilik ekranında ve App Store'da kullanılıyor.
 - Gizlilik politikası ve kullanım koşulları taslak; hukuki gözden geçirme önerilir (S-04, S-37). Değişirse uygulamadaki metin de (`apps/mobile/lib/ui/screens/privacy.dart`) aynı şekilde güncellenmeli.
-- Uygulama App Store'a çıkınca ana sayfadaki "Yakında App Store'da" düğmesi uygulama bağlantısıyla değiştirilir.
+- Uygulama App Store'da (13 Ara 2026): bütün "Yakında" düğmeleri https://apps.apple.com/tr/app/id6836164467 bağlantısına çevrildi.
 
 ## Rehber (22 yazı)
 - Yazılar `rehber/<konu>/index.html`; her birinde grafik (satır içi SVG), "Kısaca" kutusu, uyarı notu ve ilgili yazılar var. Paylaşım görselleri `rehber/img/01–20.png`.
